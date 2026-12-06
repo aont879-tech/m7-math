@@ -15,8 +15,8 @@ $x(y-2)=y+1$<br>
 $x=\dfrac{y+1}{y-2},\ y\neq2$<br>
 <b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=\dfrac{x+1}{x-2}$, ດັ່ງນັ້ນ $f^{-1}(x)=\dfrac{x+1}{x-2}$<br>
 <b>ບາດກ້າວ 4:</b> $R_f=\mathbb{R}\setminus\{2\}$ ($y=2$ ໃຫ້ $2x+1=2x-2$ ເຊິ່ງເປັນໄປບໍ່ໄດ້), ດັ່ງນັ້ນ $D_{f^{-1}}=R_f=\mathbb{R}\setminus\{2\}$<br>
-<b>ຄຳຕອບ:</b> $f^{-1}(x)=\dfrac{x+1}{x-2},\ x\neq2$</div>
-<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ 2: ຈົ່ງຊອກຕຳລາປີ້ນຂອງ $f(x)=x^2,\ x\ge0$</span><b>ບາດກ້າວ 1:</b> ຂຽນ $y=x^2,\ x\ge0$ (ສະນັ້ນ $y\ge0$)<br>
+<b>ຄຳຕອບ:</b> $f^{-1}(x)=\dfrac{x+1}{x-2},\ x\neq2$</div>`],
+[R`ຕົວຢ່າງ: ຕຳລາທີ່ຕ້ອງຈຳກັດເຂດກຳນົດ`, R`<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ 2: ຈົ່ງຊອກຕຳລາປີ້ນຂອງ $f(x)=x^2,\ x\ge0$</span><b>ບາດກ້າວ 1:</b> ຂຽນ $y=x^2,\ x\ge0$ (ສະນັ້ນ $y\ge0$)<br>
 <b>ບາດກ້າວ 2:</b> ແກ້ຊອກ $x$ ຕາມ $y$: &nbsp;$x=\pm\sqrt y$, ແຕ່ $x\ge0$ ຈຶ່ງໄດ້ $x=\sqrt y$<br>
 <b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=\sqrt x$, ດັ່ງນັ້ນ $f^{-1}(x)=\sqrt x$<br>
 <b>ບາດກ້າວ 4:</b> $D_{f^{-1}}=R_f=[0,+\infty)$<br>
