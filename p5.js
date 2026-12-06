@@ -7,8 +7,20 @@ slides:[
 <div class="box"><span class="lbl">ເງື່ອນໄຂ</span>$f$ ມີຕຳລາປີ້ນ ກໍຕໍ່ເມື່ອ $f$ ເປັນ <b>ຕຳລາໜຶ່ງຕໍ່ໜຶ່ງ</b>: $x_1\neq x_2\Rightarrow f(x_1)\neq f(x_2)$</div>
 <p>ກວດດ້ວຍເສັ້ນຂະໜານແກນ $Ox$: ຕັດເສັ້ນສະແດງບໍ່ເກີນ 1 ເມັດ. ຕຳລາທີ່ເພີ່ມຂຶ້ນ ຫຼື ຫຼຸດລົງຕະຫຼອດ ເປັນໜຶ່ງຕໍ່ໜຶ່ງ.</p>`],
 [R`ບາດກ້າວຊອກຕຳລາປີ້ນ`, R`<ol><li>ຂຽນ $y=f(x)$</li><li>ແກ້ຊອກ $x$ ຕາມ $y$</li><li>ສັບປ່ຽນ $x$ ແລະ $y$ → $y=f^{-1}(x)$</li><li>ກຳນົດເຂດກຳນົດ: $D_{f^{-1}}=R_f$</li></ol>`],
-[R`ຕົວຢ່າງ: ຕຳລາເສດສ່ວນ`, R`<div class="ex"><span class="lbl">$f(x)=\dfrac{2x+1}{x-1},\ x\neq1$</span>$y(x-1)=2x+1\Rightarrow x(y-2)=y+1\Rightarrow x=\dfrac{y+1}{y-2}$<br>$f^{-1}(x)=\dfrac{x+1}{x-2},\ x\neq2$</div>
-<div class="ex"><span class="lbl">$f(x)=x^2,\ x\ge0$</span>$f^{-1}(x)=\sqrt x,\ x\ge0$ (ຕ້ອງຈຳກັດເຂດ ຈຶ່ງເປັນໜຶ່ງຕໍ່ໜຶ່ງ)</div>`],
+[R`ຕົວຢ່າງ: ຕຳລາເສດສ່ວນ`, R`<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ 1: ຈົ່ງຊອກຕຳລາປີ້ນຂອງ $f(x)=\dfrac{2x+1}{x-1},\ x\neq1$</span><b>ບາດກ້າວ 1:</b> ຂຽນ $y=\dfrac{2x+1}{x-1}$<br>
+<b>ບາດກ້າວ 2:</b> ແກ້ຊອກ $x$ ຕາມ $y$: &nbsp;$y(x-1)=2x+1$<br>
+$xy-y=2x+1$<br>
+$xy-2x=y+1$<br>
+$x(y-2)=y+1$<br>
+$x=\dfrac{y+1}{y-2},\ y\neq2$<br>
+<b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=\dfrac{x+1}{x-2}$, ດັ່ງນັ້ນ $f^{-1}(x)=\dfrac{x+1}{x-2}$<br>
+<b>ບາດກ້າວ 4:</b> $R_f=\mathbb{R}\setminus\{2\}$ ($y=2$ ໃຫ້ $2x+1=2x-2$ ເຊິ່ງເປັນໄປບໍ່ໄດ້), ດັ່ງນັ້ນ $D_{f^{-1}}=R_f=\mathbb{R}\setminus\{2\}$<br>
+<b>ຄຳຕອບ:</b> $f^{-1}(x)=\dfrac{x+1}{x-2},\ x\neq2$</div>
+<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ 2: ຈົ່ງຊອກຕຳລາປີ້ນຂອງ $f(x)=x^2,\ x\ge0$</span><b>ບາດກ້າວ 1:</b> ຂຽນ $y=x^2,\ x\ge0$ (ສະນັ້ນ $y\ge0$)<br>
+<b>ບາດກ້າວ 2:</b> ແກ້ຊອກ $x$ ຕາມ $y$: &nbsp;$x=\pm\sqrt y$, ແຕ່ $x\ge0$ ຈຶ່ງໄດ້ $x=\sqrt y$<br>
+<b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=\sqrt x$, ດັ່ງນັ້ນ $f^{-1}(x)=\sqrt x$<br>
+<b>ບາດກ້າວ 4:</b> $D_{f^{-1}}=R_f=[0,+\infty)$<br>
+<b>ຄຳຕອບ:</b> $f^{-1}(x)=\sqrt x,\ x\ge0$ (ຕ້ອງຈຳກັດເຂດ $x\ge0$ ຈຶ່ງເປັນໜຶ່ງຕໍ່ໜຶ່ງ)</div>`],
 [R`ຄຸນລັກສະນະຂອງຕຳລາປີ້ນ`, R`<ul><li>$f\left(f^{-1}(x)\right)=x$ ແລະ $f^{-1}\left(f(x)\right)=x$</li><li>$D_{f^{-1}}=R_f,\quad R_{f^{-1}}=D_f$</li><li>$(f^{-1})^{-1}=f$</li><li>ເສັ້ນສະແດງຂອງ $f$ ແລະ $f^{-1}$ <b>ສົມມາດກັນ</b> ທຽບກັບເສັ້ນ $y=x$</li></ul>
 <svg viewBox="0 0 220 160" width="220" style="max-width:100%" role="img" aria-label="ເສັ້ນສະແດງ e^x ແລະ ln x ສົມມາດຜ່ານ y=x"><g stroke="currentColor" stroke-width="1" fill="none"><line x1="10" y1="120" x2="210" y2="120"/><line x1="70" y1="155" x2="70" y2="5"/><line x1="20" y1="155" x2="200" y2="5" stroke-dasharray="4 3" opacity=".6"/></g><path d="M10 117 C 50 110, 70 100, 90 80 S 115 20, 120 5" style="stroke:var(--blue)" fill="none" stroke-width="2"/><path d="M73 155 C 80 110, 90 100, 110 80 S 170 50, 205 45" style="stroke:var(--red)" fill="none" stroke-width="2"/><g font-size="11" fill="currentColor"><text x="124" y="16">y = eˣ</text><text x="168" y="40">y = ln x</text><text x="186" y="22">y = x</text></g></svg>`],
 [R`ຊອກຕຳລາປີ້ນຈາກ $g(ax+b)$`, R`<div class="ex"><span class="lbl">ໃຫ້ $g(3x+2)=x-1$. ຊອກ $g^{-1}(x)$</span>ວາງ $t=3x+2\Rightarrow x=\frac{t-2}3$<br>$g(t)=\frac{t-2}3-1=\frac{t-5}3$ → $g(x)=\frac{x-5}3$<br>$g^{-1}(x)=3x+5$</div>
