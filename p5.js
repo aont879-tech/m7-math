@@ -23,7 +23,17 @@ $x=\dfrac{y+1}{y-2},\ y\neq2$<br>
 <b>ຄຳຕອບ:</b> $f^{-1}(x)=\sqrt x,\ x\ge0$ (ຕ້ອງຈຳກັດເຂດ $x\ge0$ ຈຶ່ງເປັນໜຶ່ງຕໍ່ໜຶ່ງ)</div>`],
 [R`ຄຸນລັກສະນະຂອງຕຳລາປີ້ນ`, R`<ul><li>$f\left(f^{-1}(x)\right)=x$ ແລະ $f^{-1}\left(f(x)\right)=x$</li><li>$D_{f^{-1}}=R_f,\quad R_{f^{-1}}=D_f$</li><li>$(f^{-1})^{-1}=f$</li><li>ເສັ້ນສະແດງຂອງ $f$ ແລະ $f^{-1}$ <b>ສົມມາດກັນ</b> ທຽບກັບເສັ້ນ $y=x$</li></ul>
 <svg viewBox="0 0 220 160" width="220" style="max-width:100%" role="img" aria-label="ເສັ້ນສະແດງ e^x ແລະ ln x ສົມມາດຜ່ານ y=x"><g stroke="currentColor" stroke-width="1" fill="none"><line x1="10" y1="120" x2="210" y2="120"/><line x1="70" y1="155" x2="70" y2="5"/><line x1="20" y1="155" x2="200" y2="5" stroke-dasharray="4 3" opacity=".6"/></g><path d="M10 117 C 50 110, 70 100, 90 80 S 115 20, 120 5" style="stroke:var(--blue)" fill="none" stroke-width="2"/><path d="M73 155 C 80 110, 90 100, 110 80 S 170 50, 205 45" style="stroke:var(--red)" fill="none" stroke-width="2"/><g font-size="11" fill="currentColor"><text x="124" y="16">y = eˣ</text><text x="168" y="40">y = ln x</text><text x="186" y="22">y = x</text></g></svg>`],
-[R`ຊອກຕຳລາປີ້ນຈາກ $g(ax+b)$`, R`<div class="ex"><span class="lbl">ໃຫ້ $g(3x+2)=x-1$. ຊອກ $g^{-1}(x)$</span>ວາງ $t=3x+2\Rightarrow x=\frac{t-2}3$<br>$g(t)=\frac{t-2}3-1=\frac{t-5}3$ → $g(x)=\frac{x-5}3$<br>$g^{-1}(x)=3x+5$</div>
+[R`ຊອກຕຳລາປີ້ນຈາກ $g(ax+b)$`, R`<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ: ໃຫ້ $g(3x+2)=x-1$, ຈົ່ງຊອກ $g^{-1}(x)$</span><b>ຂັ້ນທີ 1: ຊອກ $g(x)$ ກ່ອນ</b> &nbsp; ວາງ $t=3x+2$<br>
+$3x=t-2\ \Rightarrow\ x=\dfrac{t-2}{3}$<br>
+ແທນໃສ່: $g(t)=\dfrac{t-2}{3}-1=\dfrac{t-2}{3}-\dfrac{3}{3}=\dfrac{t-5}{3}$<br>
+ດັ່ງນັ້ນ $g(x)=\dfrac{x-5}{3}$<br>
+<b>ຂັ້ນທີ 2: ຊອກ $g^{-1}(x)$ ຕາມ 4 ບາດກ້າວ</b><br>
+<b>ບາດກ້າວ 1:</b> ຂຽນ $y=\dfrac{x-5}{3}$<br>
+<b>ບາດກ້າວ 2:</b> ແກ້ຊອກ $x$ ຕາມ $y$: &nbsp;$3y=x-5\ \Rightarrow\ x=3y+5$<br>
+<b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=3x+5$, ດັ່ງນັ້ນ $g^{-1}(x)=3x+5$<br>
+<b>ບາດກ້າວ 4:</b> $R_g=\mathbb{R}$, ດັ່ງນັ້ນ $D_{g^{-1}}=\mathbb{R}$<br>
+<b>ກວດຄືນ:</b> $g\left(g^{-1}(x)\right)=\dfrac{(3x+5)-5}{3}=x$ ✓<br>
+<b>ຄຳຕອບ:</b> $g^{-1}(x)=3x+5$</div>
 <div class="box green"><span class="lbl">ຄູ່ຕຳລາປີ້ນທີ່ຄວນຈື່</span>$e^x\leftrightarrow\ln x$ · $\ a^x\leftrightarrow\log_ax$ · $\ x^3\leftrightarrow\sqrt[3]x$</div>`],
 [R`ສະຫຼຸບບົດ`, R`<ul><li>$f$ ມີຕຳລາປີ້ນ $\iff$ $f$ ໜຶ່ງຕໍ່ໜຶ່ງ</li><li>ຊອກ: ແກ້ $x$ ຕາມ $y$ ແລ້ວສັບປ່ຽນ</li><li>$f(f^{-1}(x))=x$; ເຂດກຳນົດ ↔ ເຂດຄ່າ</li><li>ເສັ້ນສະແດງສົມມາດຜ່ານ $y=x$</li></ul>`]
 ],
