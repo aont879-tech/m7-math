@@ -35,7 +35,14 @@ $3x=t-2\ \Rightarrow\ x=\dfrac{t-2}{3}$<br>
 <b>ກວດຄືນ:</b> $g\left(g^{-1}(x)\right)=\dfrac{(3x+5)-5}{3}=x$ ✓<br>
 <b>ຄຳຕອບ:</b> $g^{-1}(x)=3x+5$</div>
 <div class="box green"><span class="lbl">ຄູ່ຕຳລາປີ້ນທີ່ຄວນຈື່</span>$e^x\leftrightarrow\ln x$ · $\ a^x\leftrightarrow\log_ax$ · $\ x^3\leftrightarrow\sqrt[3]x$</div>`],
-[R`ສະຫຼຸບບົດ`, R`<ul><li>$f$ ມີຕຳລາປີ້ນ $\iff$ $f$ ໜຶ່ງຕໍ່ໜຶ່ງ</li><li>ຊອກ: ແກ້ $x$ ຕາມ $y$ ແລ້ວສັບປ່ຽນ</li><li>$f(f^{-1}(x))=x$; ເຂດກຳນົດ ↔ ເຂດຄ່າ</li><li>ເສັ້ນສະແດງສົມມາດຜ່ານ $y=x$</li></ul>`]
+[R`ສະຫຼຸບບົດ`, R`<ul><li>$f$ ມີຕຳລາປີ້ນ $\iff$ $f$ ໜຶ່ງຕໍ່ໜຶ່ງ</li><li>ຊອກ: ແກ້ $x$ ຕາມ $y$ ແລ້ວສັບປ່ຽນ</li><li>$f(f^{-1}(x))=x$; ເຂດກຳນົດ ↔ ເຂດຄ່າ</li><li>ເສັ້ນສະແດງສົມມາດຜ່ານ $y=x$</li></ul>`],
+[R`ຕົວຢ່າງ: ຊອກຄ່າຂອງຕຳລາປີ້ນ`, R`<div class="ex"><span class="lbl" style="display:block">ຕົວຢ່າງ: ໃຫ້ $f(x)=3x-2$, ຈົ່ງຊອກ $f^{-1}(7)$</span><b>ບາດກ້າວ 1:</b> ຂຽນ $y=3x-2$<br>
+<b>ບາດກ້າວ 2:</b> ແກ້ຊອກ $x$ ຕາມ $y$: &nbsp;$3x=y+2\ \Rightarrow\ x=\dfrac{y+2}{3}$<br>
+<b>ບາດກ້າວ 3:</b> ສັບປ່ຽນ $x$ ແລະ $y$: &nbsp;$y=\dfrac{x+2}{3}$, ດັ່ງນັ້ນ $f^{-1}(x)=\dfrac{x+2}{3}$<br>
+<b>ບາດກ້າວ 4:</b> $R_f=\mathbb{R}$, ດັ່ງນັ້ນ $D_{f^{-1}}=\mathbb{R}$<br>
+ແທນ $x=7$: &nbsp;$f^{-1}(7)=\dfrac{7+2}{3}=\dfrac{9}{3}=3$<br>
+<b>ກວດຄືນ:</b> $f(3)=3(3)-2=7$ ✓<br>
+<b>ຄຳຕອບ:</b> $f^{-1}(7)=3$</div>`]
 ],
 ex:[
 [R`ຈົ່ງຊອກຕຳລາປີ້ນຂອງ $f(x)=5x-7$.`, R`$f^{-1}(x)=\frac{x+7}5$.`],
