@@ -6,8 +6,7 @@ slides:[
 [R`ຕຳລາປີ້ນແມ່ນຫຍັງ?`, R`<p>ຕຳລາ $f$ ເອົາ $x$ ໄປເປັນ $y$. ຕຳລາປີ້ນ $f^{-1}$ ເອົາ $y$ ກັບຄືນມາເປັນ $x$:</p>$$y=f(x)\iff x=f^{-1}(y)$$
 <div class="box"><span class="lbl">ເງື່ອນໄຂ</span>$f$ ມີຕຳລາປີ້ນ ກໍຕໍ່ເມື່ອ $f$ ເປັນ <b>ຕຳລາໜຶ່ງຕໍ່ໜຶ່ງ</b>: $x_1\neq x_2\Rightarrow f(x_1)\neq f(x_2)$</div>
 <p>ກວດດ້ວຍເສັ້ນຂະໜານແກນ $Ox$: ຕັດເສັ້ນສະແດງບໍ່ເກີນ 1 ເມັດ. ຕຳລາທີ່ເພີ່ມຂຶ້ນ ຫຼື ຫຼຸດລົງຕະຫຼອດ ເປັນໜຶ່ງຕໍ່ໜຶ່ງ.</p>`],
-[R`ບາດກ້າວຊອກຕຳລາປີ້ນ`, R`<ol><li>ຂຽນ $y=f(x)$</li><li>ແກ້ຊອກ $x$ ຕາມ $y$</li><li>ສັບປ່ຽນ $x$ ແລະ $y$ → $y=f^{-1}(x)$</li><li>ກຳນົດເຂດກຳນົດ: $D_{f^{-1}}=R_f$</li></ol>
-<div class="ex"><span class="lbl">$f(x)=2x+3$</span>$y=2x+3\Rightarrow x=\dfrac{y-3}2$ → $f^{-1}(x)=\dfrac{x-3}2$</div>`],
+[R`ບາດກ້າວຊອກຕຳລາປີ້ນ`, R`<ol><li>ຂຽນ $y=f(x)$</li><li>ແກ້ຊອກ $x$ ຕາມ $y$</li><li>ສັບປ່ຽນ $x$ ແລະ $y$ → $y=f^{-1}(x)$</li><li>ກຳນົດເຂດກຳນົດ: $D_{f^{-1}}=R_f$</li></ol>`],
 [R`ຕົວຢ່າງ: ຕຳລາເສດສ່ວນ`, R`<div class="ex"><span class="lbl">$f(x)=\dfrac{2x+1}{x-1},\ x\neq1$</span>$y(x-1)=2x+1\Rightarrow x(y-2)=y+1\Rightarrow x=\dfrac{y+1}{y-2}$<br>$f^{-1}(x)=\dfrac{x+1}{x-2},\ x\neq2$</div>
 <div class="ex"><span class="lbl">$f(x)=x^2,\ x\ge0$</span>$f^{-1}(x)=\sqrt x,\ x\ge0$ (ຕ້ອງຈຳກັດເຂດ ຈຶ່ງເປັນໜຶ່ງຕໍ່ໜຶ່ງ)</div>`],
 [R`ຄຸນລັກສະນະຂອງຕຳລາປີ້ນ`, R`<ul><li>$f\left(f^{-1}(x)\right)=x$ ແລະ $f^{-1}\left(f(x)\right)=x$</li><li>$D_{f^{-1}}=R_f,\quad R_{f^{-1}}=D_f$</li><li>$(f^{-1})^{-1}=f$</li><li>ເສັ້ນສະແດງຂອງ $f$ ແລະ $f^{-1}$ <b>ສົມມາດກັນ</b> ທຽບກັບເສັ້ນ $y=x$</li></ul>
